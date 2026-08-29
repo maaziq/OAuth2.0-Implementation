@@ -24,7 +24,6 @@ public class UserController {
 				Public Home
 				
 				Login Using : localhost:8080/oauth2/authorization/google
-				
 				""";
 	}
 	
